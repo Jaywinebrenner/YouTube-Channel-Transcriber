@@ -1,0 +1,13 @@
+{
+  "name": "geochron-transcriber",
+  "type": "module",
+  "scripts": {
+    "download": "node transcribe.mjs"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "dotenv": "^16.6.1",
+    "youtube-transcript": "^1.2.1",
+    "ytdl-core": "^4.11.5"
+  }
+}

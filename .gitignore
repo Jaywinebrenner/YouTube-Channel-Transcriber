@@ -1,0 +1,27 @@
+# Environment variables
+.env
+
+# Python virtual environment
+.venv/
+__pycache__/
+
+# Node.js dependencies
+node_modules/
+
+# Temporary or generated audio/transcripts
+tmp/
+tmp_wav/
+transcripts/
+clean_transcripts/
+
+# Logs and cache
+*.log
+*.tmp
+*.cache
+
+# macOS system files
+.DS_Store
+
+# IDE / editor settings
+.vscode/
+.idea/
